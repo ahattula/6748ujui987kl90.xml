@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Maryland Matters – Healthcare Insights</title>
     <link>https://marylandmatters.org/</link>
     <description>Healthcare news items from Maryland Matters newsletters (11–19 Nov 2026), summarised as insights.</description>
+    <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
     <lastBuildDate>Mon, 23 Nov 2026 12:00:00 GMT</lastBuildDate>
 
