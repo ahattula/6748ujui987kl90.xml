@@ -6,7 +6,16 @@
     <description>Healthcare news items from Maryland Matters newsletters (11–19 Nov 2026), summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 12:30:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 13:16:02 GMT</lastBuildDate>
+
+    <item>
+      <title>Maryland state retirees still wary of Medicare Part D despite new drug plan options</title>
+      <link>https://marylandmatters.org/2026/11/26/officials-grant-more-flexibility-in-medicare-part-d-but-some-state-retirees-still-mourn-state-plan/</link>
+      <guid isPermaLink="true">https://marylandmatters.org/2026/11/26/officials-grant-more-flexibility-in-medicare-part-d-but-some-state-retirees-still-mourn-state-plan/</guid>
+      <pubDate>Thu, 26 Nov 2026 13:16:02 GMT</pubDate>
+      <dc:creator>Maryland Matters</dc:creator>
+      <description>State officials have announced new prescription drug plan options this year that give more flexibility to former state employees who were moved from a popular state drug plan to federal Medicare Part D as a cost-saving measure. Thousands of retirees were affected by the switch, and some still describe it as a "breach of trust" and remain wary of the new offer. A Towson University retiree group leader says most people are getting their drugs covered, but at higher cost and with fewer drugs on the formulary. The comments come during Medicare open enrollment for the 2027 plan year, which ends on 7 December. (Maryland Matters, 26 Nov 2026)</description>
+    </item>
 
     <item>
       <title>Maryland's ACA marketplace premiums are the lowest in the US for 2027, KFF analysis finds</title>
