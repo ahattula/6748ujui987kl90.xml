@@ -6,7 +6,16 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:34:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:47:14 GMT</lastBuildDate>
+
+    <item>
+      <title>Fewer states require prior approval for Medicaid hepatitis C cures, but Maryland still does and many patients go untreated</title>
+      <link>https://stateline.org/2026/11/30/more-states-nix-barriers-to-hepatitis-c-cure-but-many-people-still-dont-get-treated/</link>
+      <guid isPermaLink="true">https://stateline.org/2026/11/30/more-states-nix-barriers-to-hepatitis-c-cure-but-many-people-still-dont-get-treated/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:47:14 GMT</pubDate>
+      <dc:creator>Maryland Matters / Stateline</dc:creator>
+      <description>More states have eased insurer approval requirements for Medicaid patients seeking curative hepatitis C treatment this year. A report from Harvard Law School's Center for Health Law and Policy Innovation and the National Viral Hepatitis Roundtable finds 37 states with no prior authorization, while 14 states, Maryland among them, still require it for most patients. Access remains limited in practice: research from earlier this year indicates about one in three infected people are not treated within a year of diagnosis, and an October federal audit found 23% of Medicaid patients were treated within six months of testing in 2023 and 2024, falling to 5% for acute infections. (Maryland Matters, 1 Dec 2026)</description>
+    </item>
 
     <item>
       <title>Maryland awards USD 1.3 million to support residents affected by SNAP and Medicaid work requirements</title>
