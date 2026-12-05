@@ -6,7 +6,16 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:33:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:39:01 GMT</lastBuildDate>
+
+    <item>
+      <title>Study: adults with disabilities 58% more likely to report discrimination or low-quality health care</title>
+      <link>https://www.newsfromthestates.com/article/adults-disabilities-more-likely-report-subpar-healthcare-discrimination-study-finds</link>
+      <guid isPermaLink="true">https://www.newsfromthestates.com/article/adults-disabilities-more-likely-report-subpar-healthcare-discrimination-study-finds</guid>
+      <pubDate>Sat, 05 Dec 2026 13:39:01 GMT</pubDate>
+      <dc:creator>Maryland Matters / Stateline</dc:creator>
+      <description>A study in JAMA Network Open, involving researchers from Johns Hopkins University, Boston University, the University of Washington and Princeton University, finds that adults with disabilities are about 58% more likely than other adults to report discrimination or low-quality care. The analysis drew on Medical Expenditure Panel Survey data covering more than 41,000 US adults, of whom about 21% reported a disability. Disabled adults were around 65% more likely to say professionals did not listen carefully and about 71% more likely to say they were not shown respect. Among disabled adults, those who reported such experiences were about 86% more likely to report serious psychological distress and 48% more likely to report high-impact pain. The authors say the results point to ableism in health care settings. (Maryland Matters, 5 Dec 2026)</description>
+    </item>
 
     <item>
       <title>Federal agencies propose first definition of ultra-processed foods, opening comment period</title>
