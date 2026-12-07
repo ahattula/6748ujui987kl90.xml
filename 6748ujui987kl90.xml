@@ -6,7 +6,16 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:39:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:51:45 GMT</lastBuildDate>
+
+    <item>
+      <title>Maryland urges adults to check measles immunity after breakthrough cases in Baltimore</title>
+      <link>https://marylandmatters.org/2026/12/07/marylanders-asking-more-often-about-measles-vaccines-amid-rising-cases/</link>
+      <guid isPermaLink="true">https://marylandmatters.org/2026/12/07/marylanders-asking-more-often-about-measles-vaccines-amid-rising-cases/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:51:45 GMT</pubDate>
+      <dc:creator>Maryland Matters</dc:creator>
+      <description>Maryland health officials are asking residents to review their immunization records and talk to their doctors about a blood test and, where needed, a measles shot, as case numbers in the state continue to climb. The call follows two rare breakthrough infections in Baltimore among adults who had previously been vaccinated. Officials and physicians stress there is no cause for panic, noting that the two-dose MMR vaccine is about 97% effective and that Maryland remains in a relatively good position compared with other states. A Baltimore dance hall that draws more than 100 people to weekly events was among the sites identified for potential exposure, and residents report asking more often about vaccination. (Maryland Matters, 7 Dec 2026)</description>
+    </item>
 
     <item>
       <title>Study: adults with disabilities 58% more likely to report discrimination or low-quality health care</title>
