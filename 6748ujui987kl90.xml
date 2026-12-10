@@ -6,7 +6,17 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:51:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:01:29 GMT</lastBuildDate>
+
+
+    <item>
+      <title>COVID-19 outbreak at Maryland's Perkins forensic psychiatric hospital falls to four cases from a peak of 51</title>
+      <link>https://marylandmatters.org/2026/12/10/covid-19-outbreak-tamed-at-perkins-but-masking-testing-protocols-to-continue/</link>
+      <guid isPermaLink="true">https://marylandmatters.org/2026/12/10/covid-19-outbreak-tamed-at-perkins-but-masking-testing-protocols-to-continue/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:01:29 GMT</pubDate>
+      <dc:creator>Maryland Matters</dc:creator>
+      <description>A COVID-19 outbreak that began in mid-November at the Clifton T. Perkins Hospital Center, the state's maximum-security forensic psychiatric facility in Jessup, appears to be under control, with cases down to four from a high of 51 among patients and staff. State health officials said none of the cases was severe enough to require transfer for higher-level care. Masking for staff and patients and daily temperature checks for patients continue, with the facility having consulted the Maryland Department of Health and the Howard County Health Department. Experts quoted noted that confined inpatient psychiatric settings carry elevated outbreak risk, while statewide the 2026-2027 season has so far brought 31 deaths and 369 hospitalizations. (Maryland Matters, 10 Dec 2026)</description>
+    </item>
 
     <item>
       <title>Maryland urges adults to check measles immunity after breakthrough cases in Baltimore</title>
