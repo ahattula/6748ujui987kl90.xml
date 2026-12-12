@@ -6,8 +6,17 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:01:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:56:23 GMT</lastBuildDate>
 
+
+    <item>
+      <title>Federal regulators move to decertify 10 organ procurement groups, including the one serving Maryland</title>
+      <link>https://stateline.org/2026/12/11/feds-move-to-shutter-10-organ-donation-groups/</link>
+      <guid isPermaLink="true">https://stateline.org/2026/12/11/feds-move-to-shutter-10-organ-donation-groups/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:24:00 GMT</pubDate>
+      <dc:creator>Maryland Matters / Stateline</dc:creator>
+      <description>Federal regulators are moving to decertify 10 organ procurement organizations serving areas in 13 states, among them Infinite Legacy, which covers Maryland and Washington, D.C. The action follows tiered performance rankings that the Centers for Medicare &amp; Medicaid Services (CMS) released on 10 December, based on 2024 data and new measures of donation and transplantation rates. The affected organizations may appeal, and CMS says no area will be left without service during a phased transition. A further 21 organizations placed in the middle tier are not being closed immediately, but their service areas are open to bids from other groups. (Maryland Matters, 11 Dec 2026)</description>
+    </item>
 
     <item>
       <title>COVID-19 outbreak at Maryland's Perkins forensic psychiatric hospital falls to four cases from a peak of 51</title>
