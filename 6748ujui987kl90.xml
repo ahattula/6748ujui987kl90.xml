@@ -6,7 +6,16 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:32:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:59:02 GMT</lastBuildDate>
+
+    <item>
+      <title>Federal judge blocks Trump administration priorities from shaping 2027 Title X family planning grants</title>
+      <link>https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/</link>
+      <guid isPermaLink="true">https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:59:02 GMT</pubDate>
+      <dc:creator>Maryland Matters / Stateline</dc:creator>
+      <description>A federal district judge in Maryland, Deborah Boardman, has ruled that planned Trump administration changes to Title X family planning grants are unlawful and cannot apply in the 2027 funding cycle. The ruling bars the Department of Health and Human Services from requiring applicants to align with the new priorities, weighing them when awarding grants after the 11 January application deadline, or imposing them as award conditions. The priorities covered themes such as marriage and parenthood, reducing "overmedicalization" and fertility-awareness methods, and the judge found many requirements vague or in conflict with the Title X statute. The case was brought by New York and 20 other Democratic-led states plus two governors, with Maryland among those named; Congress appropriated about USD 286 million for Title X in 2026, and a separate suit remains pending in federal court in Washington, DC. (Stateline, 21 Dec 2026)</description>
+    </item>
 
     <item>
       <title>Commentary urges Maryland to modernize Medicaid eligibility checks to avoid up to USD 90 million in federal penalties</title>
