@@ -6,7 +6,16 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:59:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:41:30 GMT</lastBuildDate>
+
+    <item>
+      <title>US healthcare spending hits USD 5.7 trillion in 2025, outpacing the economy for a third year</title>
+      <link>https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/</link>
+      <guid isPermaLink="true">https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+      <dc:creator>Maryland Matters / Stateline</dc:creator>
+      <description>US national healthcare spending reached about USD 5.7 trillion in 2025, up 7.6% from USD 5.3 trillion in 2024, according to a Health Affairs study by actuaries at the CMS Office of the Actuary. It was the third consecutive year in which health spending grew faster than the overall economy, averaging USD 16,667 per person. Hospital care, physician and clinical services and retail prescription drugs were the main drivers, with drug demand rising, notably for GLP-1 obesity and diabetes medications, even as prices fell. Medicaid spending grew 9.6% after 7.5% the year before, while private insurance growth slowed to 8.2% and Medicare held at 8.3%. (Maryland Matters, 23 Dec 2026)</description>
+    </item>
 
     <item>
       <title>Federal judge blocks Trump administration priorities from shaping 2027 Title X family planning grants</title>
