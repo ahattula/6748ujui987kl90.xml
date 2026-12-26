@@ -6,7 +6,25 @@
     <description>Healthcare news items from Maryland Matters newsletters, summarised as insights.</description>
     <atom:link href="https://ahattula.github.io/6748ujui987kl90.xml/6748ujui987kl90.xml" rel="self" type="application/rss+xml" />
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:41:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:09:46 GMT</lastBuildDate>
+
+    <item>
+      <title>Maryland officials and advocates see room for cautious optimism after a costly 2026 for healthcare</title>
+      <link>https://marylandmatters.org/2026/12/26/after-healthcares-challenging-expensive-2026-officials-advocates-hope-for-better/</link>
+      <guid isPermaLink="true">https://marylandmatters.org/2026/12/26/after-healthcares-challenging-expensive-2026-officials-advocates-hope-for-better/</guid>
+      <pubDate>Sat, 26 Dec 2026 15:09:46 GMT</pubDate>
+      <dc:creator>Maryland Matters</dc:creator>
+      <description>Maryland health officials and advocates describe 2026 as a costly year, with a second straight year of double-digit marketplace premium increases and federal rules that made coverage harder to obtain. State regulators approved an average 14.6% rise for 2027, following 13.4% for 2026, although KFF analysis still places Maryland premiums well below national averages. Federal Medicaid work requirements of 80 hours a month for adults aged 19 to 64 start on 1 January 2027 and could affect up to 320,000 Marylanders, though a six-month federal grace period means Maryland will not remove non-compliant enrollees until July. The state has created a subsidy to partly replace expired federal tax credits, but it lapses in 2028 without new funding, and the 2027 session faces a USD 2.3 billion budget shortfall. Advocates are pushing options such as higher alcohol taxes and limits on spending for costly drugs, which House Health Committee chair Heather Bagnall said the panel will consider. (Maryland Matters, 26 Dec 2026)</description>
+    </item>
+
+    <item>
+      <title>Trump administration appeals ruling that narrowed Medicaid work-requirement rules for 'medically frail' enrollees</title>
+      <link>https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/</link>
+      <guid isPermaLink="true">https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Maryland Matters / Stateline</dc:creator>
+      <description>The Trump administration has appealed a federal court decision that blocked part of its June 2026 guidance on who counts as 'medically frail' under new Medicaid work requirements. The guidance would have required applicants to show a significant impairment in their ability to work, and 25 Democratic-led states sued, arguing the definition was too narrow. A judge sided partly with the states in late October. Health policy experts and patient groups, including the Center on Budget and Policy Priorities and the American Cancer Society Cancer Action Network, say the appeal adds uncertainty for eligibility workers and enrollees. Under the 2025 federal law, expansion adults must show 80 hours a month of work, school or volunteering; 31 states chose a delay to 30 June 2027, while 12 plan to start in January. (Maryland Matters / Stateline, 23 Dec 2026)</description>
+    </item>
 
     <item>
       <title>US healthcare spending hits USD 5.7 trillion in 2025, outpacing the economy for a third year</title>
